@@ -1,12 +1,12 @@
 <div align="center">
 
-  <img src="https://sebastiao-moniz.vercel.app/og-image.png" alt="Banner" width="100%" style="border-radius: 12px;"/>
+  <img src="https://sebastiao-moniz.vercel.app/og-image.png" alt="Sebastião de Sousa Moniz, Senior Software Engineer" width="100%" style="border-radius: 12px;"/>
 
   <br/>
 
   # Sebastião de Sousa Moniz
 
-  **`Senior Software Engineer · Frontend Specialist · Angola 🇦🇴`**
+  **Senior Software Engineer & Team Lead at DevTest · Full-Stack · Luanda, Angola**
 
   <p>
     <a href="https://sebastiao-moniz.vercel.app/" target="_blank">
@@ -42,22 +42,31 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-Software Developer with **6+ years of experience** across web, desktop, and mobile platforms. While I have full-stack capabilities, my heart lives in the **Frontend** — crafting beautiful, performant, and accessible user experiences that people actually enjoy using.
+Senior Software Engineer and Team Lead with **6+ years** building software used in production: multi-tenant SaaS platforms, billing and POS systems, ERP and agricultural management. I have worked with teams in Angola, Brazil and Europe, on-site, hybrid and remote.
 
-I'm driven by complex problems, passionate about open-source, and committed to sharing knowledge with the developer community through articles and projects.
-
-- 🔭 Currently building **[DevTest](https://www.devtest.co.ao/)** — QaaS platform for Angola's tech ecosystem
-- 🌱 Currently deepening expertise in **Blazor, React, Next.js & .NET**
-- 👯 Looking to collaborate on **innovative open-source projects**
-- 💬 Ask me about **Frontend Development, C# or Java**
-- 📫 Reach me at **sebastiaodesousam@outlook.pt**
-- ⚡ Fun fact: *I believe I'm a good person who loves a good challenge!*
+- At **[DevTest](https://www.devtest.co.ao/)** I lead the development and testing department and stay hands-on, from requirements to production release
+- I work across web (React, Next.js, .NET), mobile (React Native) and desktop (C#, Electron, Java)
+- I care about system design: scalability, maintainability and real-world use before quick fixes
+- Languages: Portuguese (native), English (professional)
+- Reach me at **sebastiaodesousam@outlook.pt**
 
 ---
 
-## 🛠️ Tech Stack
+## Featured Projects
+
+| Project | What it is | Main tech |
+| --- | --- | --- |
+| [Portfolio](https://github.com/Cientista-Avogadro/sebasti.ao) ([live](https://sebastiao-moniz.vercel.app/)) | Bilingual portfolio with PDF CV generation | Next.js, TypeScript |
+| [UI/UX Product Engineer](https://github.com/Cientista-Avogadro/ui-ux-product-engineer) | Claude Code skill to audit and improve UI/UX and accessibility | JavaScript |
+| [Interest Destinations](https://github.com/Cientista-Avogadro/interest-destinations) ([live](https://interest-destinations.vercel.app)) | App to bookmark places of interest | TypeScript |
+| [Drogaria API](https://github.com/Cientista-Avogadro/drogaria) | REST API for a drugstore | Java, Spring Boot |
+| [St. Maze Love](https://github.com/Cientista-Avogadro/st-maze-love) ([live](https://st-maze-love.vercel.app)) | 3D maze game in the browser | HTML, JavaScript |
+
+---
+
+## Tech Stack
 
 ### Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -71,6 +80,7 @@ I'm driven by complex problems, passionate about open-source, and committed to s
 ![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
 
 ### Backend
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -80,15 +90,30 @@ I'm driven by complex problems, passionate about open-source, and committed to s
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![Payload CMS](https://img.shields.io/badge/Payload_CMS-000000?style=flat-square&logo=payloadcms&logoColor=white)
 
-### Databases
+### Mobile and Desktop
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=black)
+
+### Databases and Services
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
 
-### Tools & Cloud
+### Tools and Cloud
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
@@ -96,29 +121,15 @@ I'm driven by complex problems, passionate about open-source, and committed to s
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Activity
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=cientista-avogadro&show_icons=true&locale=en&theme=vision-friendly-dark&hide_border=true&bg_color=0a0a0f&title_color=c8f564&icon_color=7c6af7&text_color=b0b0c0" alt="GitHub Stats" height="165"/>
-  &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=cientista-avogadro&show_icons=true&locale=en&layout=compact&theme=vision-friendly-dark&hide_border=true&bg_color=0a0a0f&title_color=c8f564&text_color=b0b0c0" alt="Top Languages" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=cientista-avogadro&theme=vision-friendly-dark&hide_border=true&background=0a0a0f&ring=c8f564&fire=7c6af7&currStreakLabel=c8f564" alt="GitHub contribution streak" width="500"/>
 
-  <br/>
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=cientista-avogadro&theme=vision-friendly-dark&hide_border=true&background=0a0a0f&ring=c8f564&fire=7c6af7&currStreakLabel=c8f564" alt="GitHub Streak" width="500"/>
-
-  <br/>
-
-  <img src="https://github-profile-trophy.vercel.app/?username=cientista-avogadro&theme=darkhub&no-frame=true&row=1&column=6" alt="Trophies"/>
-
-</div>
-
----
-
-<div align="center">
-  <sub>Built with ❤️ from Luanda, Angola 🇦🇴</sub>
 </div>
