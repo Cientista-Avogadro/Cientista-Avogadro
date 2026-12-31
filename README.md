@@ -4,9 +4,7 @@
 
   <br/>
 
-  # Sebastião de Sousa Moniz
-
-  **Senior Software Engineer & Team Lead at DevTest · Full-Stack · Luanda, Angola**
+  <sub>at DevTest · Luanda, Angola</sub>
 
   <p>
     <a href="https://sebastiao-moniz.vercel.app/" target="_blank">
